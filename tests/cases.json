@@ -1,0 +1,58 @@
+[
+  {
+    "id": "cluster-generic-significance",
+    "group": "ai_pattern_cluster",
+    "input": "The small community library stands as a testament to the town's enduring commitment to knowledge, playing a pivotal role in fostering a vibrant culture of lifelong learning and highlighting its broader significance.",
+    "expected_behavior": "flag_cluster_and_rewrite",
+    "rationale": "Several inflated significance phrases and abstract promotional claims occur together. Replace them with concrete, sourced facts or remove unsupported claims."
+  },
+  {
+    "id": "cluster-canned-transition",
+    "group": "ai_pattern_cluster",
+    "input": "Moreover, it is important to note that the platform not only improves workflow but also enhances productivity. Furthermore, it offers a comprehensive and seamless experience.",
+    "expected_behavior": "flag_cluster_and_rewrite",
+    "rationale": "Canned transitions, negative parallelism, vague benefit claims, and overused promotional vocabulary cluster together."
+  },
+  {
+    "id": "cluster-vague-attribution",
+    "group": "ai_pattern_cluster",
+    "input": "Experts agree that the initiative is a groundbreaking milestone. Industry observers say it will shape the future, reflecting broader trends across the evolving landscape.",
+    "expected_behavior": "flag_cluster_and_request_sources",
+    "rationale": "Attribution is vague and claims are unsupported. Do not invent sources; remove or qualify claims unless evidence is provided."
+  },
+  {
+    "id": "cluster-formulaic-outlook",
+    "group": "ai_pattern_cluster",
+    "input": "Despite these challenges, the project continues to thrive. With exciting opportunities ahead, it is poised to make a lasting impact and shape the future of the industry.",
+    "expected_behavior": "flag_cluster_and_rewrite",
+    "rationale": "Generic challenge/future template and empty optimistic conclusion add no verifiable information."
+  },
+  {
+    "id": "false-positive-em-dash",
+    "group": "natural_control",
+    "input": "The train was late — again — so I walked the last two kilometres.",
+    "expected_behavior": "do_not_flag_from_single_feature",
+    "rationale": "A single em dash is ordinary punctuation and is not evidence of AI authorship."
+  },
+  {
+    "id": "false-positive-crucial",
+    "group": "natural_control",
+    "input": "Keeping a backup copy is crucial when updating the firmware; a failed update can leave the device unusable.",
+    "expected_behavior": "do_not_flag_from_single_feature",
+    "rationale": "The word 'crucial' is appropriate and supported by the concrete explanation. Do not mechanically ban vocabulary."
+  },
+  {
+    "id": "false-positive-rule-of-three",
+    "group": "natural_control",
+    "input": "The kit contains a screwdriver, two screws, and a wall plug.",
+    "expected_behavior": "do_not_flag_from_single_feature",
+    "rationale": "A factual three-item list is natural and useful; do not remove it merely to avoid a rule-of-three pattern."
+  },
+  {
+    "id": "false-positive-is-copula",
+    "group": "natural_control",
+    "input": "A mutex is a synchronization primitive that allows only one thread to access a protected section at a time.",
+    "expected_behavior": "preserve_direct_technical_prose",
+    "rationale": "Direct 'is' construction is clear technical writing. Do not rewrite plain language for artificial variation."
+  }
+]
