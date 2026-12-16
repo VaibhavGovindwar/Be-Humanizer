@@ -53,7 +53,7 @@ See [INSTALL.md](INSTALL.md) for this and every other install path (manual copy,
 ## Usage
 
 ```
-/be-humanizer <paste your draft here>
+/be-humanizer
 ```
 
 Or just write normally — once installed, Be-Humanizer's rules apply automatically to substantial written output unless you've asked for a different style.
