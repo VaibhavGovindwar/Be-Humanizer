@@ -20,7 +20,7 @@
 1. **[Wikipedia:Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)** — WikiProject AI Cleanup's descriptive catalog of tells found in real AI-generated Wikipedia edits.
 2. **A human-first writing protocol** — the same patterns turned into prescriptive rules, plus genre-specific tone guidance and a pre-send checklist.
 
-Full details on installing and running it — in Claude Code's terminal, on claude.ai, and how to get it listed publicly — are in **[INSTALL.md](INSTALL.md)**.
+Full details on installing and running it — in Claude Code's terminal, on claude.ai, and compatible agents — are in **[INSTALL.md](INSTALL.md)**. See [COMPATIBILITY.md](COMPATIBILITY.md) for native support versus instruction-based workarounds, and [tests/](tests/) for balanced evaluation cases.
 
 ## Repository layout
 
@@ -48,7 +48,7 @@ be-humanizer/
 /plugin install be-humanizer@be-humanizer-marketplace
 ```
 
-See [INSTALL.md](INSTALL.md) for this and every other install path (manual copy, claude.ai upload, Cowork, submitting to the public community marketplace, and using the skill in other AI platforms like Codex, Gemini CLI, Cursor, and Copilot).
+See [INSTALL.md](INSTALL.md) for installation, validation, ZIP packaging, and behavioral testing. See [COMPATIBILITY.md](COMPATIBILITY.md) for platform-specific support notes.
 
 ## Usage
 
@@ -74,6 +74,17 @@ Full lists and sourcing are in [`skills/be-humanizer/references/wikipedia_patter
 ## Philosophy
 
 No single tell is proof. An em dash or one "crucial" means nothing on its own — these patterns are signal in clusters, not in isolation. Be-Humanizer treats its own catalog the same way: a checklist for catching structural habits, not a list of banned words to dodge mechanically.
+
+## Testing
+
+Run the fixture integrity tests with:
+
+```bash
+python -m unittest discover -s tests -v
+python scripts/package_skill.py
+```
+
+These tests validate the skill assets and evaluation fixtures. They do not score model outputs; use the scenarios in `tests/cases.json` for manual or model-assisted review.
 
 ## Contributing
 
