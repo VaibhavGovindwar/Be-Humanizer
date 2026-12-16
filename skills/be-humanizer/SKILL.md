@@ -22,6 +22,9 @@ This skill is meant to be invoked explicitly as `/be-humanizer` on a piece of te
 
 ## Core principle
 
+Do not claim that rewriting can guarantee a particular AI-detector result or evade all detectors. Pattern review is editorial guidance, not reliable authorship attribution; detectors can produce false positives and false negatives.
+
+
 Write to communicate, explain, and inform — not to sound impressive or to perform competence. Specificity and plain language beat polish. If a passage could be pasted into an article about almost any other subject with only the nouns changed, rewrite it.
 
 ## Rules to apply while drafting
