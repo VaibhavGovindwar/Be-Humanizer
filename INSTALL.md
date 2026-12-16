@@ -47,13 +47,12 @@ After installation, check `/plugin` and invoke the skill. The marketplace route 
 Run these commands from the repository root. Validate the plugin manifest and skill directory separately so the marketplace manifest does not hide component-level validation:
 
 ```bash
-claude plugin validate .claude-plugin/plugin.json --strict
+claude plugin validate . --strict
 claude plugin validate skills --strict
-claude plugin validate .claude-plugin/marketplace.json --strict
 python -m unittest discover -s tests -v
 ```
 
-The `plugin validate` command checks manifests and supported component metadata; it does not prove that the model will activate or follow the skill correctly. Run the behavioral checks below as well.
+The repository root contains both marketplace and plugin manifests. Root validation checks the marketplace and plugin components; the second command explicitly checks the skills directory. Validation checks structure and metadata, not model behavior. Run the behavioral checks below as well.
 
 ### Test explicit invocation and automatic activation separately
 
