@@ -48,11 +48,10 @@ Run these commands from the repository root. Validate the plugin manifest and sk
 
 ```bash
 claude plugin validate . --strict
-claude plugin validate skills --strict
 python -m unittest discover -s tests -v
 ```
 
-The repository root contains both marketplace and plugin manifests. Root validation checks the marketplace and plugin components; the second command explicitly checks the skills directory. Validation checks structure and metadata, not model behavior. Run the behavioral checks below as well.
+The repository root contains the marketplace and plugin manifests plus the skill directory. The root validation checks the plugin package structure and metadata. It does not prove that the model will activate or follow the skill correctly. Run the behavioral checks below as well.
 
 ### Test explicit invocation and automatic activation separately
 
