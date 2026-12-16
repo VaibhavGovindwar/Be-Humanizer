@@ -1,0 +1,10 @@
+{
+  "name": "be-humanizer",
+  "description": "Detect AI-sounding writing patterns and rewrite them into natural, human prose, based on Wikipedia's Signs of AI writing guide and a human-first writing protocol.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vaibhav Govindwar"
+  },
+  "homepage": "https://github.com/VaibhavGovindwar/Be-Humanizer",
+  "repository": "https://github.com/VaibhavGovindwar/Be-Humanizer"
+}

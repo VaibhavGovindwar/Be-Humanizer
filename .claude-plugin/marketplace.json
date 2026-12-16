@@ -1,0 +1,14 @@
+{
+  "name": "be-humanizer-marketplace",
+  "description": "Marketplace hosting the Be-Humanizer skill plugin: detect AI patterns, refine the writing, preserve the meaning.",
+  "owner": {
+    "name": "Vaibhav Govindwar"
+  },
+  "plugins": [
+    {
+      "name": "be-humanizer",
+      "source": "./",
+      "description": "Detect AI-sounding writing patterns and rewrite them into natural, human prose."
+    }
+  ]
+}
